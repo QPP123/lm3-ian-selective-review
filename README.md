@@ -1,6 +1,6 @@
-# LM3–IAC Selective Review
+# LM3–IAN Selective Review
 
-Companion code repository for a research manuscript on selective review in automated cone-beam CT assessment of mandibular third molar–inferior alveolar canal relationships.
+Companion code repository for a research manuscript on selective review in automated cone-beam CT assessment of mandibular third molar–inferior alveolar nerve (IAN) relationships.
 
 ## Status
 
