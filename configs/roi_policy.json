@@ -1,0 +1,11 @@
+{
+  "mandible_distance_mm": 8.0,
+  "minimum_fraction_near_mandible": 0.5,
+  "minimum_component_volume_mm3": 30.0,
+  "side_tolerance_mm": 3.0,
+  "anchor_graph_max_centroid_distance_mm": 25.0,
+  "anchor_graph_min_distinct_classes": 2,
+  "target_to_anchor_max_surface_distance_mm": 15.0,
+  "roi_margin_mm": 20.0,
+  "boundary_guard_mm": 2.0
+}

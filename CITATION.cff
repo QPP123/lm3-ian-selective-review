@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying article, accepted for publication in BMC Oral Health, when using these selected methods."
+title: "LM3–IAN selective review methods"
+authors:
+  - family-names: Qiao
+    given-names: Kuiyao
+  - family-names: Gong
+    given-names: Weitao
+  - family-names: Bao
+    given-names: Dongyu
+  - family-names: Shen
+    given-names: Yue
+  - family-names: Qin
+    given-names: Haiyan
+preferred-citation:
+  type: article
+  title: "Automated mandibular third molar–canal assessment with clinically anchored selective review: a retrospective cone-beam computed tomography study"
+  journal: "BMC Oral Health"
+  authors:
+    - family-names: Qiao
+      given-names: Kuiyao
+    - family-names: Gong
+      given-names: Weitao
+    - family-names: Bao
+      given-names: Dongyu
+    - family-names: Shen
+      given-names: Yue
+    - family-names: Qin
+      given-names: Haiyan

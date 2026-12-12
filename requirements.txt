@@ -1,0 +1,5 @@
+# CPU methods and examples. Original local analysis package versions were not recorded.
+# NumPy 1.22 introduced the quantile method keyword used by fit.
+numpy>=1.22
+scipy
+pandas
